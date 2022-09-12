@@ -11,4 +11,3 @@ Scope of the UI:
     - upvote/downvote
     - create comments
 
-# API
