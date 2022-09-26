@@ -101,5 +101,4 @@ class TelemetryEvent {
 
 <<Interface>> IPipelineBulder
 IPipelineBulder: Add(IFilter) bool
-
 ```
