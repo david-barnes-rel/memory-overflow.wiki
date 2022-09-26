@@ -52,7 +52,7 @@ I suppose the monolith makes unit testing easier but given a small 3 line change
 
 ---
 
-# Chapter 11
+# Chapter 11 Pipes and Filters
 I decided to follow the same pattern as the book. Pipeline architecture style is pretty generic. I could use things like [Mediatr](https://garywoodfine.com/how-to-use-mediatr-pipeline-behaviours/) to do a validation and logging pipeline, but I decided to follow the filter/proceed steps. My use case will now be around "telemetry" of the application and capturing different telemetry events. The ideas is there are 3 events that will be logged to 3 different tables depending on the type.
 
 ## Telemetry data
