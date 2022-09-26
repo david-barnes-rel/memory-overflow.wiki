@@ -91,7 +91,7 @@ IFilter: CanRun(TelemetryEvent) bool
 IFilter: Add(ITransformer) bool
 
 <<Interface>> ITransformer
-ITransformer: Run(TelemetryEvent) bool
+ITransformer: Run(TelemetryEvent)
 
 class TelemetryEvent {
   <<POCO>>
