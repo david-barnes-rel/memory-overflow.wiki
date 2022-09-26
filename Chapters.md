@@ -1,4 +1,4 @@
-# Chapter 1 Layered-architecture style
+# Chapter 10 Layered-architecture style
 ![](https://camo.githubusercontent.com/fb897acc2233e88d3d8ea19f4ee9f4504b385c7cc983706059b0d00ca28981c3/68747470733a2f2f6c6561726e696e672e6f7265696c6c792e636f6d2f6c6962726172792f766965772f66756e64616d656e74616c732d6f662d736f6674776172652f393738313439323034333434372f6173736574732f666f73615f313030312e706e67)
 
 This separation of concerns within the layered architecture style makes it easy to build separation between the different roles in the architecture. Components in each layer have a specific layer and are limited in scope and responsibilities. The layered architecture is technically partitioned. As a result any particular business domain is spread throughout all the layers of architecture.
@@ -52,7 +52,7 @@ I suppose the monolith makes unit testing easier but given a small 3 line change
 
 ---
 
-Chapter 11
+# Chapter 11
 I decided to follow the same pattern as the book. Pipeline architecture style is pretty generic. I could use things like [Mediatr](https://garywoodfine.com/how-to-use-mediatr-pipeline-behaviours/) to do a validation and logging pipeline, but I decided to follow the filter/proceed steps. My use case will now be around "telemetry" of the application and capturing different telemetry events. The ideas is there are 3 events that will be logged to 3 different tables depending on the type.
 
 ## Telemetry data
