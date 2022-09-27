@@ -57,6 +57,9 @@ class TelemetryEvent {
 IPipelineBulder: Add(IFilter) bool
 ```
 
+## Data Model
+Similar to the telemetry events, each event has it's own table. While this may not be true in a production application I added it to show off it's strengths.
+
 ## Architecture Review
 
 ![image](https://user-images.githubusercontent.com/112966752/192645132-0892664a-8ca7-4345-982e-753f3e16d745.png)
