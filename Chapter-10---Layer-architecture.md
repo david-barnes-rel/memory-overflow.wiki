@@ -15,7 +15,7 @@ I can now see why this is a good choice for small simple projects as it gives yo
 On the con side I also fell trap to the service-based pattern but I will probably copy this branch and do a write up there. Ideally maybe we'd used something like mediatR in this type of project setup since you can encapsulate the commands instead of using the "God" service to do all the work for you. While in this branch it wasn't a problem you can quickly see how adding more methods can get these services to grow to an unrealistic level.
 
 ### Ratings
-![](https://camo.githubusercontent.com/a772d94344b7edc1ff02f7d27c8945eed49afa2908bfe6013a468ffc8f93d7bc/68747470733a2f2f6c6561726e696e672e6f7265696c6c792e636f6d2f6c6962726172792f766965772f66756e64616d656e74616c732d6f662d736f6674776172652f393738313439323034333434372f6173736574732f666f73615f313030362e706e67)
+![image](https://user-images.githubusercontent.com/112966752/192646238-dd5a88ad-91ea-424d-9cb9-1a43abc1d5da.png)
 
 ### Quanta
 Number of quanta of 1 makes a lot of sense as the system is self contained and completely encapsulated. This by definition is a monolith repo. 
