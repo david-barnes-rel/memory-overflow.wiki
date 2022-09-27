@@ -1,8 +1,9 @@
-# Chapter 11 Pipes and Filters
+# Overview
 ![image](https://user-images.githubusercontent.com/112966752/192645034-10299b43-6430-4f4b-be74-72e5422bdff7.png)
 
-I decided to follow the same pattern as the book. Pipeline architecture style is pretty generic. I could use things like [Mediatr](https://garywoodfine.com/how-to-use-mediatr-pipeline-behaviours/) to do a validation and logging pipeline, but I decided to follow the filter/proceed steps. My use case will now be around "telemetry" of the application and capturing different telemetry events. The ideas is there are 3 events that will be logged to 3 different tables depending on the type. There are 4 components to this style
+I decided to follow the same pattern as the book. Pipeline architecture style is pretty generic. I could use things like [Mediatr](https://garywoodfine.com/how-to-use-mediatr-pipeline-behaviours/) to do a validation and logging pipeline, but I decided to follow the filter/proceed steps. My use case will now be around "telemetry" of the application and capturing different telemetry events. The ideas is there are 3 events that will be logged to 3 different tables depending on the type. 
 
+This style has 4 main components:
 - Producer => the starting point of the process, in my case it's an http end point but it could be any business logic that can create an event.
 - Filter/Tester => function in the pipeline that is responsible for testing the input and determining if the input is relevant to the transformer.
 - Transformer => After the filter has ensured this data is appropriate for this use case the transformer runs the business logic to map or transform the data to the correct structure, either creating more messages/pipes or saving it to a datastore. In my case we just saved it to a sql table.
