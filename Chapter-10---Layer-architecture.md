@@ -1,10 +1,12 @@
 # Chapter 10 Layered-architecture style
-![](https://camo.githubusercontent.com/fb897acc2233e88d3d8ea19f4ee9f4504b385c7cc983706059b0d00ca28981c3/68747470733a2f2f6c6561726e696e672e6f7265696c6c792e636f6d2f6c6962726172792f766965772f66756e64616d656e74616c732d6f662d736f6674776172652f393738313439323034333434372f6173736574732f666f73615f313030312e706e67)
+![image](https://user-images.githubusercontent.com/112966752/192648469-d46946fd-febf-45fa-94cc-71d00df5bf55.png)
 
 This separation of concerns within the layered architecture style makes it easy to build separation between the different roles in the architecture. Components in each layer have a specific layer and are limited in scope and responsibilities. The layered architecture is technically partitioned. As a result any particular business domain is spread throughout all the layers of architecture.
 
 In this repo I locked each layer down. The presentation layer can only communicate with the business layer and so forth.
-![image](https://user-images.githubusercontent.com/112966752/192648469-d46946fd-febf-45fa-94cc-71d00df5bf55.png)
+
+![image](https://user-images.githubusercontent.com/112966752/192648518-4db88266-fab7-4de3-868a-e364974ea000.png)
+
 
 This was used to explore the extreme case of using this pattern. I've seen the anti-pattern called the `sinkhole` anti-pattern where each layer is really just a pass through down to the lower layer. It causes more complexity in the code base and extra unneeded operations. For instance why are there 3 representations for the Post object? It causes extra overhead when iterating on the system. 
 
