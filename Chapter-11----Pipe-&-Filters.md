@@ -63,6 +63,10 @@ Similar to the telemetry events, each event has it's own table. While this may n
 ## Architecture Review
 
 ![image](https://user-images.githubusercontent.com/112966752/192645132-0892664a-8ca7-4345-982e-753f3e16d745.png)
+
+### Partitioning Type
+Technical makes sense, you don't have to have much knowledge about the domain you are working in to implement this pattern.
+
 ### Quanta
 Number of quanta of 1 makes a lot of sense as the system is self contained and completely encapsulated. This by definition is a monolith pattern.
 
