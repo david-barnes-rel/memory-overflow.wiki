@@ -51,5 +51,5 @@ Surprised to see reliability at 3 stars. My guess is because it's a monolith so 
 ### Simplicity  
 As mentioned earlier this is easy to follow and you don't need a deep understanding of the system in order to get your head around the code. The code is easily navigable and a developer can debug an application without too much friction.
 
-### Testability:
+### Testability
 I suppose the monolith makes unit testing easier but given a small 3 line change could break a system in a whole different area that the developer has no idea. Any change can require the entire application to be tested as it's not very clear what all the different dependencies are and what could break. 
