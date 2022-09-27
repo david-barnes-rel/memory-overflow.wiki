@@ -98,7 +98,7 @@ Since this is still a monolith the reliability factor is the same as the Layer A
 ### Simplicity 
 This pattern is very straight forward and easy to understand. The architecture code was very minimal and may require some small changes, but since it's modular it doesn't leave a lot of room for 2nd guessing and interpretations.
 
-### Testability:
+### Testability
 I can see why this may rate higher than the layered architecture, you can decouple each piece and test each piece without a lot of dependency. This can allow for more flexibility to unit tests as well as breaking down the parts during integration testing to test the different configurations.
 
 
