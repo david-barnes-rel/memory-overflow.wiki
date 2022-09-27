@@ -16,7 +16,7 @@ I can now see why this is a good choice for small simple projects as it gives yo
 ## Cons
 On the con side I also fell trap to the service-based pattern but I will probably copy this branch and do a write up there. Ideally maybe we'd used something like mediatR in this type of project setup since you can encapsulate the commands instead of using the "God" service to do all the work for you. While in this branch it wasn't a problem you can quickly see how adding more methods can get these services to grow to an unrealistic level.
 
-### Ratings
+## Architecture Review
 ![image](https://user-images.githubusercontent.com/112966752/192646238-dd5a88ad-91ea-424d-9cb9-1a43abc1d5da.png)
 ### Partitioning Type
 Technical makes sense, you don't have to have much knowledge about the domain you are working in to implement this pattern.
