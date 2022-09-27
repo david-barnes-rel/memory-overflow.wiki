@@ -1,4 +1,4 @@
-# Chapter 10 Layered-architecture style
+# Overview
 ![image](https://user-images.githubusercontent.com/112966752/192648469-d46946fd-febf-45fa-94cc-71d00df5bf55.png)
 
 This separation of concerns within the layered architecture style makes it easy to build separation between the different roles in the architecture. Components in each layer have a specific layer and are limited in scope and responsibilities. The layered architecture is technically partitioned. As a result any particular business domain is spread throughout all the layers of architecture.
@@ -16,7 +16,7 @@ I can now see why this is a good choice for small simple projects as it gives yo
 ## Cons
 On the con side I also fell trap to the service-based pattern but I will probably copy this branch and do a write up there. Ideally maybe we'd used something like mediatR in this type of project setup since you can encapsulate the commands instead of using the "God" service to do all the work for you. While in this branch it wasn't a problem you can quickly see how adding more methods can get these services to grow to an unrealistic level.
 
-## Architecture Review
+# Architecture Review
 ![image](https://user-images.githubusercontent.com/112966752/192646238-dd5a88ad-91ea-424d-9cb9-1a43abc1d5da.png)
 ### Partitioning Type
 Technical makes sense, you don't have to have much knowledge about the domain you are working in to implement this pattern.
